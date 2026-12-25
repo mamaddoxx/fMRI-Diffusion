@@ -1,6 +1,6 @@
 # Data-Efficient Diffusion Models for Functional MRI Signal Generation
 
-Research code by Mohammad Esfandiarpour exploring diffusion-based generation of multivariate fMRI region-of-interest time series when training data are limited. The experiments investigate self-supervised conditioning, temporal and spectral objectives, latent diffusion, patch-based latent diffusion, and exploratory inpainting.
+Research code exploring diffusion-based generation of multivariate fMRI region-of-interest time series when training data are limited. The experiments investigate self-supervised conditioning, temporal and spectral objectives, latent diffusion, patch-based latent diffusion, and exploratory inpainting.
 
 ## Repository layout
 
